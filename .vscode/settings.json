@@ -1,0 +1,18 @@
+{
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar",
+        "c:\\Users\\Albert\\OneDrive\\Desktop\\Materi Semester 3\\Pemrograman Berbasis Objek\\openjfx-27_windows-x64_bin-sdk\\javafx-sdk-27\\lib\\javafx.media.jar",
+        "c:\\Users\\Albert\\OneDrive\\Desktop\\Materi Semester 3\\Pemrograman Berbasis Objek\\openjfx-27_windows-x64_bin-sdk\\javafx-sdk-27\\lib\\javafx.swing.jar",
+        "c:\\Users\\Albert\\OneDrive\\Desktop\\Materi Semester 3\\Pemrograman Berbasis Objek\\openjfx-27_windows-x64_bin-sdk\\javafx-sdk-27\\lib\\javafx.web.jar",
+        "c:\\Users\\Albert\\OneDrive\\Desktop\\Materi Semester 3\\Pemrograman Berbasis Objek\\openjfx-27_windows-x64_bin-sdk\\javafx-sdk-27\\lib\\javafx-swt.jar",
+        "c:\\Users\\Albert\\OneDrive\\Desktop\\Materi Semester 3\\Pemrograman Berbasis Objek\\openjfx-27_windows-x64_bin-sdk\\javafx-sdk-27\\lib\\jbcrypt-0.4 (1).jar",
+        "c:\\Users\\Albert\\OneDrive\\Desktop\\Materi Semester 3\\Pemrograman Berbasis Objek\\openjfx-27_windows-x64_bin-sdk\\javafx-sdk-27\\lib\\jdk.jsobject.jar",
+        "c:\\Users\\Albert\\OneDrive\\Desktop\\Materi Semester 3\\Pemrograman Berbasis Objek\\openjfx-27_windows-x64_bin-sdk\\javafx-sdk-27\\lib\\jfx.incubator.input.jar",
+        "c:\\Users\\Albert\\OneDrive\\Desktop\\Materi Semester 3\\Pemrograman Berbasis Objek\\openjfx-27_windows-x64_bin-sdk\\javafx-sdk-27\\lib\\jfx.incubator.richtext.jar",
+        "c:\\Users\\Albert\\OneDrive\\Desktop\\Materi Semester 3\\Pemrograman Berbasis Objek\\openjfx-27_windows-x64_bin-sdk\\javafx-sdk-27\\lib\\postgresql-42.7.14.jar",
+        "c:\\Users\\Albert\\OneDrive\\Desktop\\Materi Semester 3\\Pemrograman Berbasis Objek\\openjfx-27_windows-x64_bin-sdk\\javafx-sdk-27\\lib\\javafx.base.jar",
+        "c:\\Users\\Albert\\OneDrive\\Desktop\\Materi Semester 3\\Pemrograman Berbasis Objek\\openjfx-27_windows-x64_bin-sdk\\javafx-sdk-27\\lib\\javafx.controls.jar",
+        "c:\\Users\\Albert\\OneDrive\\Desktop\\Materi Semester 3\\Pemrograman Berbasis Objek\\openjfx-27_windows-x64_bin-sdk\\javafx-sdk-27\\lib\\javafx.fxml.jar",
+        "c:\\Users\\Albert\\OneDrive\\Desktop\\Materi Semester 3\\Pemrograman Berbasis Objek\\openjfx-27_windows-x64_bin-sdk\\javafx-sdk-27\\lib\\javafx.graphics.jar"
+    ]
+}

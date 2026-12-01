@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Nota Pesanan</title>
+<style>
+    body { font-family: 'Segoe UI', Helvetica, Arial, sans-serif; color: #3b2a1e; background: #fff7f0; margin: 0; padding: 24px; }
+    .box { max-width: 820px; margin: auto; background: #fff; border-radius: 10px; overflow: hidden;
+           box-shadow: 0 2px 14px rgba(255, 106, 19, 0.20); }
+    .top { background: linear-gradient(90deg, #ff6a13, #ff8a3d); color: #fff; padding: 26px 32px; }
+    .top h1 { margin: 0; font-size: 34px; letter-spacing: 3px; }
+    .top .sub { margin-top: 4px; font-size: 14px; letter-spacing: 6px; opacity: .95; }
+    .content { padding: 26px 32px 30px 32px; }
+    .info { width: 100%; border-collapse: collapse; margin-bottom: 18px; }
+    .info td { vertical-align: top; padding: 3px 0; font-size: 14px; }
+    .info td.label { color: #9a6b47; width: 130px; }
+    .info td.right { text-align: right; }
+    h3 { margin: 18px 0 8px 0; color: #e55a00; font-size: 15px; letter-spacing: 1px; }
+    table.items { width: 100%; border-collapse: collapse; font-size: 14px; }
+    table.items th { background: #fff0e3; color: #c84e00; text-align: left; padding: 9px 8px; border-bottom: 2px solid #ff8a3d; }
+    table.items td { padding: 9px 8px; border-bottom: 1px solid #f3e3d5; }
+    .num { text-align: right; white-space: nowrap; }
+    th.num { text-align: right; }
+    table.sum { margin-left: auto; margin-top: 14px; border-collapse: collapse; font-size: 14px; min-width: 300px; }
+    table.sum td { padding: 4px 8px; }
+    table.sum td.num { text-align: right; }
+    table.sum tr.total td { border-top: 2px solid #ff6a13; padding-top: 9px; font-size: 17px; font-weight: bold; color: #e55a00; }
+    .foot { text-align: center; color: #9a6b47; font-size: 12px; padding: 14px; border-top: 1px dashed #f0cdb0; margin: 0 32px; }
+    .spacer { height: 18px; }
+</style>
+</head>
+<body>
+<div class="box">
+    <div class="top">
+        <h1>SOPI INDONESIA</h1>
+        <div class="sub">NOTA PESANAN</div>
+    </div>
+    <div class="content">
+        <table class="info">
+            <tr>
+                <td class="label">Nama Pembeli</td><td>: {{namaPembeli}}</td>
+                <td class="right"><b>Nama Penjual:</b> {{namaPenjual}}</td>
+            </tr>
+            <tr><td class="label">Alamat Pembeli</td><td colspan="2">: {{alamatPembeli}}</td></tr>
+            <tr><td class="label">No. Handphone</td><td colspan="2">: {{noHP}}</td></tr>
+        </table>
+
+        <table class="info">
+            <tr><td class="label">No. Pesanan</td><td>: {{noPesanan}}</td></tr>
+            <tr><td class="label">Tanggal Transaksi</td><td>: {{tanggal}}</td></tr>
+            <tr><td class="label">Metode Pembayaran</td><td>: {{metode}}</td></tr>
+            <tr><td class="label">Jasa Kirim</td><td>: Reguler</td></tr>
+        </table>
+
+        <h3>RINCIAN PESANAN</h3>
+        <table class="items">
+            <thead>
+                <tr><th>No</th><th>Produk</th><th>Variasi</th><th class="num">Harga</th><th class="num">Qty</th><th class="num">Subtotal</th></tr>
+            </thead>
+            <tbody>
+                {{itemRows}}
+            </tbody>
+        </table>
+
+        <table class="sum">
+            <tr><td>Subtotal Pesanan</td><td class="num">{{subtotal}}</td></tr>
+            <tr><td>Total Kuantitas</td><td class="num">{{totalQty}} produk</td></tr>
+            <tr><td>Ongkos Kirim</td><td class="num">{{ongkir}}</td></tr>
+            <tr><td>Biaya Layanan</td><td class="num">{{biayaLayanan}}</td></tr>
+            <tr class="total"><td>TOTAL PEMBAYARAN</td><td class="num">{{total}}</td></tr>
+        </table>
+    </div>
+    <div class="foot">Biaya-biaya yang ditagihkan sudah termasuk PPN</div>
+    <div class="spacer"></div>
+</div>
+</body>
+</html>

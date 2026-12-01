@@ -1,0 +1,50 @@
+{
+    "java.project.sourcePaths": ["src"],
+    "java.project.outputPath": "bin",
+    "java.project.referencedLibraries": {
+        "include": [
+            "lib/**/*.jar",
+            "c:\\javafx-sdk-27\\lib\\javafx.base.jar",
+            "c:\\javafx-sdk-27\\lib\\javafx.controls.jar",
+            "c:\\javafx-sdk-27\\lib\\javafx.fxml.jar",
+            "c:\\javafx-sdk-27\\lib\\javafx.graphics.jar",
+            "c:\\javafx-sdk-27\\lib\\javafx.media.jar",
+            "c:\\javafx-sdk-27\\lib\\javafx.swing.jar",
+            "c:\\javafx-sdk-27\\lib\\javafx.web.jar",
+            "c:\\javafx-sdk-27\\lib\\javafx-swt.jar",
+            "c:\\javafx-sdk-27\\lib\\jdk.jsobject.jar",
+            "c:\\javafx-sdk-27\\lib\\jfx.incubator.input.jar",
+            "c:\\javafx-sdk-27\\lib\\jfx.incubator.richtext.jar",
+            "c:\\javafx-sdk-27\\lib\\postgresql-42.7.14.jar",
+            "c:\\java-sdk\\javafx-sdk-27\\lib\\javafx.base.jar",
+            "c:\\java-sdk\\javafx-sdk-27\\lib\\javafx.controls.jar",
+            "c:\\java-sdk\\javafx-sdk-27\\lib\\javafx.fxml.jar",
+            "c:\\java-sdk\\javafx-sdk-27\\lib\\javafx.graphics.jar",
+            "c:\\java-sdk\\javafx-sdk-27\\lib\\javafx.media.jar",
+            "c:\\java-sdk\\javafx-sdk-27\\lib\\javafx.swing.jar",
+            "c:\\java-sdk\\javafx-sdk-27\\lib\\javafx.web.jar",
+            "c:\\java-sdk\\javafx-sdk-27\\lib\\javafx-swt.jar",
+            "c:\\java-sdk\\javafx-sdk-27\\lib\\jdk.jsobject.jar",
+            "c:\\java-sdk\\javafx-sdk-27\\lib\\jfx.incubator.input.jar",
+            "c:\\java-sdk\\javafx-sdk-27\\lib\\jfx.incubator.richtext.jar",
+            "c:\\java-sdk\\javafx-sdk-27\\lib\\postgresql-42.7.14.jar",
+            "c:\\javafx-sdk\\lib\\javafx.base.jar",
+            "c:\\javafx-sdk\\lib\\javafx.controls.jar",
+            "c:\\javafx-sdk\\lib\\javafx.fxml.jar",
+            "c:\\javafx-sdk\\lib\\javafx.graphics.jar",
+            "c:\\javafx-sdk\\lib\\javafx.media.jar",
+            "c:\\javafx-sdk\\lib\\javafx.swing.jar",
+            "c:\\javafx-sdk\\lib\\javafx.web.jar",
+            "c:\\javafx-sdk\\lib\\javafx-swt.jar",
+            "c:\\javafx-sdk\\lib\\jbcrypt-0.4.jar",
+            "c:\\javafx-sdk\\lib\\jdk.jsobject.jar",
+            "c:\\javafx-sdk\\lib\\jfx.incubator.input.jar",
+            "c:\\javafx-sdk\\lib\\jfx.incubator.richtext.jar",
+            "c:\\javafx-sdk\\lib\\postgresql-42.7.14.jar"
+        ],
+        "exclude": [
+            "lib/postgresql-42.7.14.jar"
+        ]
+    }
+    
+}
