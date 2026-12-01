@@ -1,4 +1,4 @@
-# SopiFX - Penjualan Online (JavaFX + PostgreSQL)
+# Sopi - Penjualan Online (JavaFX + PostgreSQL)
 
 Lanjutan dari project "Penjualan Online" (console, SOPI Indonesia) menjadi aplikasi JavaFX
 dengan database PostgreSQL, login, dan dashboard bertema oren.
