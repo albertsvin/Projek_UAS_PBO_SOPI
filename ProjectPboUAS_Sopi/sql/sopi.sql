@@ -1,15 +1,7 @@
--- ============================================================
--- SOPI - 11 tabel sesuai class diagram
--- Aman dijalankan ulang. Data pesanan lama akan terhapus,
--- data buyer, seller, metode, dan katalog (termasuk stok) tetap.
--- ============================================================
-
--- 1. Buang tabel pesanan versi lama (yang pakai array) dan tabel turunan
 DROP TABLE IF EXISTS sopi_pakaian, sopi_sepatu, sopi_kacamata, sopi_kaoskaki, sopi_topi CASCADE;
 DROP TABLE IF EXISTS sopi_penjualan_item CASCADE;
 DROP TABLE IF EXISTS sopi_penjualan CASCADE;
 
--- 2. sopi_produk versi lama adalah katalog -> ganti nama jadi sopi_produk_katalog
 DO $$
 BEGIN
     IF EXISTS (SELECT 1 FROM information_schema.columns
@@ -25,7 +17,6 @@ BEGIN
     END IF;
 END $$;
 
--- 3. Tabel dasar
 CREATE TABLE IF NOT EXISTS sopi_seller (
     id          integer GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
     nama_toko   varchar(60)  NOT NULL,
@@ -61,7 +52,6 @@ CREATE TABLE IF NOT EXISTS sopi_produk_katalog (
     stok   integer NOT NULL DEFAULT 0 CHECK (stok >= 0)
 );
 
--- 4. Penjualan dan Produk (item yang dibeli di sebuah penjualan)
 CREATE TABLE sopi_penjualan (
     id          integer GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
     no_pesanan  varchar(30) NOT NULL UNIQUE,
@@ -79,7 +69,6 @@ CREATE TABLE sopi_produk (
     kuantitas     integer NOT NULL CHECK (kuantitas > 0)
 );
 
--- 5. Subclass Produk (satu tabel per subclass, id = id produk induknya)
 CREATE TABLE sopi_pakaian (
     id             integer PRIMARY KEY REFERENCES sopi_produk (id) ON DELETE CASCADE,
     jenis_pakaian  varchar(30) NOT NULL,
@@ -109,7 +98,6 @@ CREATE TABLE sopi_topi (
     jenis_topi  varchar(30) NOT NULL
 );
 
--- 6. Data awal (dilewati kalau sudah ada)
 INSERT INTO sopi_seller (nama_toko, alamat_toko, no_hp_toko, username, password) VALUES
     ('Eagle Clothing', 'Jakarta', '081298765432', 'eagle',   'pbkdf2$120000$G+vqJ0zOCcHkIDg/8FXB9g==$lmTytwzZYj0FdnibXxJ00tdwY+i7cf8zlFtZ2YANapo='),
     ('Seller 2',       'Jakarta', '081200000002', 'seller2', 'pbkdf2$120000$nwISDw1DJAgkEDNAwdMr6Q==$BKVTkL3oDWoMpf6/L2Zo74eM3xdokIy7bIJciC3Lr0s='),
@@ -129,6 +117,5 @@ INSERT INTO sopi_produk_katalog (jenis, nama, harga, stok) VALUES
     ('TOPI',     'Topi Polos Kekinian',   15000, 100)
 ON CONFLICT (nama) DO NOTHING;
 
--- 7. Hak akses (ganti nama user kalau beda dengan di PostgreSQLConnection.java)
 GRANT ALL PRIVILEGES ON ALL TABLES IN SCHEMA public TO "Tristan Angello Gunawan";
 GRANT ALL PRIVILEGES ON ALL SEQUENCES IN SCHEMA public TO "Tristan Angello Gunawan";
